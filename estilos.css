@@ -1,0 +1,127 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --morado:      #6C63FF;
+    --morado-suave:#E8E7FF;
+    --fondo:       #EEF0FF;
+    --texto:       #3D3D5C;
+    --gris:        #9999AA;
+    --blanco:      #FFFFFF;
+    --radio:       14px;
+}
+
+body {
+    min-height: 100vh;
+    background: var(--fondo);
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ── Card ── */
+.card {
+    background: var(--blanco);
+    border-radius: 24px;
+    padding: 48px 40px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 8px 32px rgba(108,99,255,0.10);
+    text-align: center;
+}
+
+.card h1 {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--morado);
+    margin-bottom: 6px;
+}
+
+.card p {
+    color: var(--gris);
+    font-size: 14px;
+    margin-bottom: 28px;
+}
+
+/* ── Grupos de campo ── */
+.form-group {
+    text-align: left;
+    margin-bottom: 16px;
+    position: relative;
+}
+
+label {
+    display: block;
+    font-size: 12px;
+    color: var(--gris);
+    margin-bottom: 6px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1.5px solid var(--morado-suave);
+    border-radius: var(--radio);
+    font-size: 15px;
+    color: var(--texto);
+    background: var(--blanco);
+    outline: none;
+    transition: border-color .2s;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus {
+    border-color: var(--morado);
+}
+
+/* ── Ojito ── */
+.toggle-eye {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    color: var(--gris);
+}
+
+/* ── Botón ── */
+.btn-submit {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    background: var(--morado);
+    color: var(--blanco);
+    border: none;
+    border-radius: var(--radio);
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background .2s, transform .1s;
+}
+
+.btn-submit:hover  { background: #574fd6; }
+.btn-submit:active { transform: scale(0.98); }
+
+/* ── Mensajes ── */
+.mensaje {
+    margin-top: 16px;
+    padding: 12px 16px;
+    border-radius: var(--radio);
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.exito { background: #e6faf5; color: #1a9e7a; border: 1.5px solid #1a9e7a; }
+.error { background: #fff0f3; color: #d63060; border: 1.5px solid #d63060; }
+.info  { background: var(--morado-suave); color: var(--morado); border: 1.5px solid var(--morado); font-size: 13px; margin-top: 8px; }
